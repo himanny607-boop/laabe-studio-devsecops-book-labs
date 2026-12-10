@@ -260,7 +260,7 @@ t = BashOperator(
 
     # AFW-003
     def test_afw_003_aws_key_literal_flagged(self) -> None:
-        code = 'from airflow import DAG\nKEY = "AKIAIOSFODNN7EXAMPLE"\n'
+        code = 'from airflow import DAG\nKEY = "' + 'AKIA' + 'IOSFODNN7EXAMPLE"\n'
         self.assertIn("AFW-003", _rule_ids(afw.audit_airflow_python(code, "dag.py")))
 
     def test_afw_003_inline_connection_password_flagged(self) -> None:

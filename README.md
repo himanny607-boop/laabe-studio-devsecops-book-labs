@@ -1,13 +1,13 @@
-# Laabe Studio — Complete Amazon KDP Technical Book Code Labs (`v2.0.0-complete`)
+# Laabe Studio — Complete Amazon KDP Technical Book Code Labs (`v2.1.0`)
 
-[![Books](https://img.shields.io/badge/Technical%20Books-65%20KDP%20Monographs-0A66C2?style=for-the-badge)](https://laabe-studio.pages.dev/)
-[![Unit Tests](https://img.shields.io/badge/Verified%20Unit%20Tests-7%2C762%20PASS-2EA44F?style=for-the-badge)](#companion-code-labs-index-65-technical-books--7762-verified-tests)
+[![Books](https://img.shields.io/badge/Technical%20Books-67%20KDP%20Monographs-0A66C2?style=for-the-badge)](https://laabe-studio.pages.dev/)
+[![Unit Tests](https://img.shields.io/badge/Verified%20Unit%20Tests-8%2C207%20PASS-2EA44F?style=for-the-badge)](#companion-code-labs-index-67-technical-books--8207-verified-tests)
 [![Dependencies](https://img.shields.io/badge/Third--Party%20Deps-0%20Pure%20Stdlib-6E40C9?style=for-the-badge)](#quick-start-one-line-lab-execution)
 [![License](https://img.shields.io/badge/License-MIT-F38020?style=for-the-badge)](./LICENSE)
 
-Official **MIT-licensed companion code repository** covering **all 65 English Amazon KDP technical engineering books** (`Book 27` through `Book 222`) by **Laabe Studio** (QuanTong Master Inc), headlined by the **1000-SKU 24-Chapter Dark-Gold Master Codex (`Book 222`)**.
+Official **MIT-licensed companion code repository** covering **all 67 English Amazon KDP technical engineering books** (`Book 27` through `Book 226`) by **Laabe Studio** (QuanTong Master Inc), featuring the **1000-SKU 24-Chapter Dark-Gold Master Codex (`Book 222`)**, **AI Agent MCP Security, Tool Sandboxing & Prompt Firewalls (`Book 225`)**, and **Stripe PCI Webhooks, Supabase RLS & Firebase Security (`Book 226`)**.
 
-Every single lab ships with **100% zero-dependency Python 3.11+ security auditors, reliability engines, unified OASIS SARIF 2.1.0 CI/CD gates, and complete offline `unittest` suites** (**7,762 passing tests across 65 books**, **0 third-party dependencies**, **0 network calls**, **0 `.pyc` artifacts**).
+Every single lab ships with **100% zero-dependency Python 3.11+ security auditors, reliability engines, unified OASIS SARIF 2.1.0 CI/CD gates, and complete offline `unittest` suites** (**8,207 passing tests across 67 books**, **0 third-party dependencies**, **0 network calls**, **0 `.pyc` artifacts**).
 
 > **Note on Scope:** In the tradition of O'Reilly and Manning companion repositories, this public repo includes **only the open-source companion Python code labs, runnable demos, and unit tests** extracted from each book's `code_samples/`. Complete architectural blueprints, threat models, production remediation playbooks, and enterprise case studies are published in the **Amazon KDP full editions**, our **Whop Commercial Store**, and the **Laabe Studio Enterprise Sovereign Vault (`LS-130 $999`)**.
 
@@ -22,20 +22,22 @@ Every single lab ships with **100% zero-dependency Python 3.11+ security auditor
 
 ## Laabe Studio Ecosystem & Full Editions
 
-- **Full Amazon KDP Editions & Official Storefront (`LS-130 $999` Master Vault & 132 Pro CLI Toolkits)**: https://laabe-studio.pages.dev/
-- **292 Free Offline Browser DevTools & Security Evaluators (GitHub Pages)**: https://himanny607-boop.github.io/laabe-studio-site/
+- **Full Amazon KDP Editions & Official Storefront (`LS-130 $999` Master Vault & 135 Pro CLI Toolkits)**: https://laabe-studio.pages.dev/
+- **300 Free Offline Browser DevTools & Security Evaluators (GitHub Pages)**: https://himanny607-boop.github.io/laabe-studio-site/
 - **Whop Flagship Commercial Store (Enterprise Toolkits & Bundles)**: https://whop.com/laabe-studio/
 - **Laabe Studio Substack Deep-Dive Engineering Newsletter**: https://laabestudio.substack.com/
-- **52 Free MIT DevSecOps Mini CLI Scanners**: https://github.com/himanny607-boop/laabe-studio-devsecops-mini
-- **25 Single-File Substack SARIF CLI Auditors**: https://github.com/himanny607-boop/laabe-studio-substack-cli-vault
-- **55 Free Cyber-Noir Detective HTML5 Arcade**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
+- **53 Free MIT DevSecOps Mini CLI Scanners**: https://github.com/himanny607-boop/laabe-studio-devsecops-mini
+- **26 Single-File Substack SARIF CLI Auditors (160 Core Rules)**: https://github.com/himanny607-boop/laabe-studio-substack-cli-vault
+- **56 Free Cyber-Noir Detective HTML5 Arcade**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 
 ---
 
-## Companion Code Labs Index (65 Technical Books · 7,762 Verified Tests)
+## Companion Code Labs Index (67 Technical Books · 8,207 Verified Tests)
 
 | Book | Technical Book Title | Lab Directory | Unit Tests | Core Engineering & Security Topics |
 |---|---|---|---|---|
+| **Book 226** | **Stripe PCI Webhooks, Supabase RLS & Firebase Security** | [`labs/book226-stripe-pci-webhooks-supabase-rls-firebase-security`](./labs/book226-stripe-pci-webhooks-supabase-rls-firebase-security) | **225 PASS** | 51-rule SARIF 2.1.0 gate: Stripe HMAC-SHA256 webhook verification & PCI-DSS 4.0 (`STR-001..015`), Supabase PostgreSQL RLS (`SUP-001..015`), Firebase Firestore/Storage/AppCheck (`FBX-001..015`) & 6 payment-to-BaaS kill chains (`PAY-KC01..06`) |
+| **Book 225** | **AI Agent MCP Security, Tool Sandboxing & Prompt Firewalls** | [`labs/book225-ai-agent-mcp-security-tool-sandboxing-prompt-firewalls`](./labs/book225-ai-agent-mcp-security-tool-sandboxing-prompt-firewalls) | **220 PASS** | 51-rule SARIF 2.1.0 gate: MCP schema poisoning & SHA-256 rug-pull lockfiles (`MCP-001..015`), Zero-Trust tool sandboxing & Python AST wrapper auditor (`SBX-001..015`), bidirectional prompt firewall & DLP (`PFW-001..015`) & 6 agentic kill chains (`MCP-KC01..06`) |
 | **Book 222 (1000-SKU Codex)** | **The 1000-SKU Sovereign Enterprise DevSecOps, Edge & SLSA Master Codex** | [`labs/book222-sovereign-enterprise-devsecops-master-codex`](./labs/book222-sovereign-enterprise-devsecops-master-codex) | **272 PASS** | Cloudflare Workers/D1/R2 edge Zero-Trust, GitHub OIDC & SLSA Level 3 provenance, NIST FIPS 203/204/205 PQC CBOM, 7-Framework Compliance (`DORA`/`NIS2`/`SOC2`/`ISO27001`/`HIPAA`/`PCI-DSS 4.0`/`EU AI Act`) & 10 kill chains |
 | **Book 218** | **Airflow, Temporal, Spark & Iceberg Data Platform Security** | [`labs/book218-airflow-temporal-spark-iceberg-security`](./labs/book218-airflow-temporal-spark-iceberg-security) | 251 PASS | Apache Airflow DAG hardening, Temporal workflow isolation, Spark/Iceberg/Trino ACL governance & SARIF CI gate |
 | **Book 217** | **Post-Quantum Cryptography, CBOM & TLS 1.3 Migration Engineering** | [`labs/book217-post-quantum-cbom-tls13-migration`](./labs/book217-post-quantum-cbom-tls13-migration) | 224 PASS | NIST FIPS 203/204/205 PQC CBOM inventory, Harvest-Now-Decrypt-Later (HNDL) risk scoring & TLS 1.3 hybrid KEM auditing |
@@ -102,7 +104,7 @@ Every single lab ships with **100% zero-dependency Python 3.11+ security auditor
 | **Book 35** | **Zero-Dep Python CLI & Local Security Playbook** | [`labs/book035-zerodep-python-cli-local-security`](./labs/book035-zerodep-python-cli-local-security) | 28 PASS | Local secret scanning, constant-time HMAC verification, safe path canonicalization & CLI hardening recipes |
 | **Book 27** | **Local-First SQLite & Python Production Engineering Handbook** | [`labs/book027-localfirst-sqlite-python-production`](./labs/book027-localfirst-sqlite-python-production) | 20 PASS | Production SQLite WAL configuration, transactional outbox, busy-timeout retry & atomic persistence recipes |
 
-**Total Verified Coverage:** **65 / 65 Technical Book Labs PASS · 7,762 / 7,762 Unit Tests PASS · 0 External Dependencies**
+**Total Verified Coverage:** **67 / 67 Technical Book Labs PASS · 8,207 / 8,207 Unit Tests PASS · 0 External Dependencies**
 
 ---
 
@@ -114,20 +116,20 @@ Clone the repository and run any book's complete companion lab offline with **ze
 git clone https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs.git
 cd laabe-studio-devsecops-book-labs
 
+# Run Book 226 (Stripe PCI Webhooks, Supabase RLS & Firebase Security — 225 tests):
+(cd labs/book226-stripe-pci-webhooks-supabase-rls-firebase-security && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p "test_*.py" -v)
+
+# Run Book 225 (AI Agent MCP Security, Tool Sandboxing & Prompt Firewalls — 220 tests):
+(cd labs/book225-ai-agent-mcp-security-tool-sandboxing-prompt-firewalls && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p "test_*.py" -v)
+
 # Run Book 222 (1000-SKU Sovereign Enterprise DevSecOps, Edge & SLSA Master Codex — 272 tests):
 (cd labs/book222-sovereign-enterprise-devsecops-master-codex && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p "test_*.py" -v)
 
 # Run Book 222 Sovereign SARIF Hub CLI demo (48 rules, 10 kill chains, 7 frameworks):
 (cd labs/book222-sovereign-enterprise-devsecops-master-codex && PYTHONDONTWRITEBYTECODE=1 python3 -B unified_sovereign_sarif_hub.py --demo-hardened --format summary)
-
-# Run Book 200 (200th Edition Enterprise DevSecOps & Cloud Governance Bible — 240 tests):
-(cd labs/book200-enterprise-devsecops-governance-bible && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p "test_*.py" -v)
-
-# Run Book 170 (170th Edition Enterprise AI Agent, MCP & LLM Security — 150 tests):
-(cd labs/book170-enterprise-ai-agent-mcp-llm-security && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p "test_*.py" -v)
 ```
 
-### Run All 65 Book Lab Suites (7,762 Tests) in One Command
+### Run All 67 Book Lab Suites (8,207 Tests) in One Command
 
 ```bash
 for lab in labs/*; do
@@ -141,10 +143,10 @@ done
 ## Get the Complete Books & Enterprise Pro CLI Toolkits
 
 - **Full Amazon KDP Technical Monographs** (complete multi-chapter architectures, attack/defense walkthroughs, production runbooks & compliance mappings): **https://laabe-studio.pages.dev/**
-- **292 Free Offline Browser DevTools & Sovereign Security Evaluators**: **https://himanny607-boop.github.io/laabe-studio-site/**
+- **300 Free Offline Browser DevTools & Sovereign Security Evaluators**: **https://himanny607-boop.github.io/laabe-studio-site/**
 - **Whop Flagship Commercial Store (`LS-130 $999` Master Vault & Enterprise Bundles)**: **https://whop.com/laabe-studio/**
 - **Laabe Studio Substack Technical Newsletter**: **https://laabestudio.substack.com/**
-- **52 Free MIT Mini CLI Scanners**: **https://github.com/himanny607-boop/laabe-studio-devsecops-mini**
+- **53 Free MIT Mini CLI Scanners**: **https://github.com/himanny607-boop/laabe-studio-devsecops-mini**
 
 ## License
 

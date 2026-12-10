@@ -1,13 +1,13 @@
-# Laabe Studio — Complete Amazon KDP Technical Book Code Labs (`v2.1.0`)
+# Laabe Studio — Complete Amazon KDP Technical Book Code Labs (`v2.2.0`)
 
-[![Books](https://img.shields.io/badge/Technical%20Books-67%20KDP%20Monographs-0A66C2?style=for-the-badge)](https://laabe-studio.pages.dev/)
-[![Unit Tests](https://img.shields.io/badge/Verified%20Unit%20Tests-8%2C207%20PASS-2EA44F?style=for-the-badge)](#companion-code-labs-index-67-technical-books--8207-verified-tests)
+[![Books](https://img.shields.io/badge/Technical%20Books-68%20KDP%20Monographs-0A66C2?style=for-the-badge)](https://laabe-studio.pages.dev/)
+[![Unit Tests](https://img.shields.io/badge/Verified%20Unit%20Tests-8%2C531%20PASS-2EA44F?style=for-the-badge)](#companion-code-labs-index-68-technical-books--8531-verified-tests)
 [![Dependencies](https://img.shields.io/badge/Third--Party%20Deps-0%20Pure%20Stdlib-6E40C9?style=for-the-badge)](#quick-start-one-line-lab-execution)
 [![License](https://img.shields.io/badge/License-MIT-F38020?style=for-the-badge)](./LICENSE)
 
-Official **MIT-licensed companion code repository** covering **all 67 English Amazon KDP technical engineering books** (`Book 27` through `Book 226`) by **Laabe Studio** (QuanTong Master Inc), featuring the **1000-SKU 24-Chapter Dark-Gold Master Codex (`Book 222`)**, **AI Agent MCP Security, Tool Sandboxing & Prompt Firewalls (`Book 225`)**, and **Stripe PCI Webhooks, Supabase RLS & Firebase Security (`Book 226`)**.
+Official **MIT-licensed companion code repository** covering **all 68 English Amazon KDP technical engineering books** (`Book 27` through `Book 230`) by **Laabe Studio** (QuanTong Master Inc), featuring **SPIFFE/SPIRE, GraphQL Federation & FluxCD GitOps Security (`Book 230`)**, **Stripe PCI Webhooks, Supabase RLS & Firebase Security (`Book 226`)**, **AI Agent MCP Security, Tool Sandboxing & Prompt Firewalls (`Book 225`)**, and the **1000-SKU 24-Chapter Dark-Gold Master Codex (`Book 222`)**.
 
-Every single lab ships with **100% zero-dependency Python 3.11+ security auditors, reliability engines, unified OASIS SARIF 2.1.0 CI/CD gates, and complete offline `unittest` suites** (**8,207 passing tests across 67 books**, **0 third-party dependencies**, **0 network calls**, **0 `.pyc` artifacts**).
+Every single lab ships with **100% zero-dependency Python 3.11+ security auditors, reliability engines, unified OASIS SARIF 2.1.0 CI/CD gates, and complete offline `unittest` suites** (**8,531 passing tests across 68 books**, **0 third-party dependencies**, **0 network calls**, **0 `.pyc` artifacts**).
 
 > **Note on Scope:** In the tradition of O'Reilly and Manning companion repositories, this public repo includes **only the open-source companion Python code labs, runnable demos, and unit tests** extracted from each book's `code_samples/`. Complete architectural blueprints, threat models, production remediation playbooks, and enterprise case studies are published in the **Amazon KDP full editions**, our **Whop Commercial Store**, and the **Laabe Studio Enterprise Sovereign Vault (`LS-130 $999`)**.
 
@@ -32,10 +32,11 @@ Every single lab ships with **100% zero-dependency Python 3.11+ security auditor
 
 ---
 
-## Companion Code Labs Index (67 Technical Books · 8,207 Verified Tests)
+## Companion Code Labs Index (68 Technical Books · 8,531 Verified Tests)
 
 | Book | Technical Book Title | Lab Directory | Unit Tests | Core Engineering & Security Topics |
 |---|---|---|---|---|
+| **Book 230** | **SPIFFE/SPIRE, GraphQL Federation & FluxCD GitOps Security** | [`labs/book230-spiffe-spire-graphql-federation-fluxcd-gitops-security`](./labs/book230-spiffe-spire-graphql-federation-fluxcd-gitops-security) | **324 PASS** | 51-rule SARIF 2.1.0 gate: SPIFFE/SPIRE workload identity & X.509/JWT-SVID verification (`SPF-001..015`), GraphQL Federation v2 / Apollo Router & query complexity (`GQL-001..015`), FluxCD/Helm/Kustomize GitOps supply chain (`FLX-001..015`) & 6 tri-plane kill chains (`TRI-KC01..06`) |
 | **Book 226** | **Stripe PCI Webhooks, Supabase RLS & Firebase Security** | [`labs/book226-stripe-pci-webhooks-supabase-rls-firebase-security`](./labs/book226-stripe-pci-webhooks-supabase-rls-firebase-security) | **225 PASS** | 51-rule SARIF 2.1.0 gate: Stripe HMAC-SHA256 webhook verification & PCI-DSS 4.0 (`STR-001..015`), Supabase PostgreSQL RLS (`SUP-001..015`), Firebase Firestore/Storage/AppCheck (`FBX-001..015`) & 6 payment-to-BaaS kill chains (`PAY-KC01..06`) |
 | **Book 225** | **AI Agent MCP Security, Tool Sandboxing & Prompt Firewalls** | [`labs/book225-ai-agent-mcp-security-tool-sandboxing-prompt-firewalls`](./labs/book225-ai-agent-mcp-security-tool-sandboxing-prompt-firewalls) | **220 PASS** | 51-rule SARIF 2.1.0 gate: MCP schema poisoning & SHA-256 rug-pull lockfiles (`MCP-001..015`), Zero-Trust tool sandboxing & Python AST wrapper auditor (`SBX-001..015`), bidirectional prompt firewall & DLP (`PFW-001..015`) & 6 agentic kill chains (`MCP-KC01..06`) |
 | **Book 222 (1000-SKU Codex)** | **The 1000-SKU Sovereign Enterprise DevSecOps, Edge & SLSA Master Codex** | [`labs/book222-sovereign-enterprise-devsecops-master-codex`](./labs/book222-sovereign-enterprise-devsecops-master-codex) | **272 PASS** | Cloudflare Workers/D1/R2 edge Zero-Trust, GitHub OIDC & SLSA Level 3 provenance, NIST FIPS 203/204/205 PQC CBOM, 7-Framework Compliance (`DORA`/`NIS2`/`SOC2`/`ISO27001`/`HIPAA`/`PCI-DSS 4.0`/`EU AI Act`) & 10 kill chains |
@@ -104,7 +105,7 @@ Every single lab ships with **100% zero-dependency Python 3.11+ security auditor
 | **Book 35** | **Zero-Dep Python CLI & Local Security Playbook** | [`labs/book035-zerodep-python-cli-local-security`](./labs/book035-zerodep-python-cli-local-security) | 28 PASS | Local secret scanning, constant-time HMAC verification, safe path canonicalization & CLI hardening recipes |
 | **Book 27** | **Local-First SQLite & Python Production Engineering Handbook** | [`labs/book027-localfirst-sqlite-python-production`](./labs/book027-localfirst-sqlite-python-production) | 20 PASS | Production SQLite WAL configuration, transactional outbox, busy-timeout retry & atomic persistence recipes |
 
-**Total Verified Coverage:** **67 / 67 Technical Book Labs PASS · 8,207 / 8,207 Unit Tests PASS · 0 External Dependencies**
+**Total Verified Coverage:** **68 / 68 Technical Book Labs PASS · 8,531 / 8,531 Unit Tests PASS · 0 External Dependencies**
 
 ---
 
@@ -115,6 +116,9 @@ Clone the repository and run any book's complete companion lab offline with **ze
 ```bash
 git clone https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs.git
 cd laabe-studio-devsecops-book-labs
+
+# Run Book 230 (SPIFFE/SPIRE, GraphQL Federation & FluxCD GitOps Security — 324 tests):
+(cd labs/book230-spiffe-spire-graphql-federation-fluxcd-gitops-security && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p "test_*.py" -v)
 
 # Run Book 226 (Stripe PCI Webhooks, Supabase RLS & Firebase Security — 225 tests):
 (cd labs/book226-stripe-pci-webhooks-supabase-rls-firebase-security && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p "test_*.py" -v)
@@ -129,7 +133,7 @@ cd laabe-studio-devsecops-book-labs
 (cd labs/book222-sovereign-enterprise-devsecops-master-codex && PYTHONDONTWRITEBYTECODE=1 python3 -B unified_sovereign_sarif_hub.py --demo-hardened --format summary)
 ```
 
-### Run All 67 Book Lab Suites (8,207 Tests) in One Command
+### Run All 68 Book Lab Suites (8,531 Tests) in One Command
 
 ```bash
 for lab in labs/*; do

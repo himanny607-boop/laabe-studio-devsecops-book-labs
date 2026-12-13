@@ -1,13 +1,13 @@
-# Laabe Studio — Complete Amazon KDP Technical Book Code Labs (`v2.10.0`)
+# Laabe Studio — Complete Amazon KDP Technical Book Code Labs (`v2.11.0`)
 
-[![Books](https://img.shields.io/badge/Technical%20Books-83%20KDP%20Monographs-0A66C2?style=for-the-badge)](https://laabe-studio.pages.dev/)
-[![Unit Tests](https://img.shields.io/badge/Verified%20Unit%20Tests-12%2C188%20PASS-2EA44F?style=for-the-badge)](#companion-code-labs-index-83-technical-books--12188-verified-tests)
+[![Books](https://img.shields.io/badge/Technical%20Books-85%20KDP%20Monographs-0A66C2?style=for-the-badge)](https://laabe-studio.pages.dev/)
+[![Unit Tests](https://img.shields.io/badge/Verified%20Unit%20Tests-12%2C668%20PASS-2EA44F?style=for-the-badge)](#companion-code-labs-index-85-technical-books--12668-verified-tests)
 [![Dependencies](https://img.shields.io/badge/Third--Party%20Deps-0%20Pure%20Stdlib-6E40C9?style=for-the-badge)](#quick-start-one-line-lab-execution)
 [![License](https://img.shields.io/badge/License-MIT-F38020?style=for-the-badge)](./LICENSE)
 
-Official **MIT-licensed companion code repository** covering **all 83 English Amazon KDP technical engineering books** (`Book 27` through `Book 260` — spanning our **262-Title KDP Catalog**) by **Laabe Studio** (QuanTong Master Inc), featuring **2027 Stripe Subscription Billing, Dunning & Churn Engineering (`Book 260`)**, **2027 SQLite WAL, Litestream & Single-Node Production Mastery (`Book 259`)**, **Next.js, Supabase & PostgreSQL RLS Multi-Tenant Architecture 2027 (`Book 257`)**, **GitHub Actions CI/CD & Supply-Chain Security Handbook 2027 (`Book 256`)**, **PostgreSQL & pgvector Production RAG Engineering 2027 (`Book 253`)**, **Cloudflare Workers, D1 & R2 Production Engineering 2027 (`Book 252`)**, **Multi-PSP Revenue Engineering 2027 (`Book 249`)**, **Self-Hosted Docker, VPS & n8n Production Security Handbook 2027 (`Book 248`)**, **Production Micro-SaaS AI Architecture 2027 (`Book 246`)**, **The 2027 AI Agent Engineer's Complete Omnibus 3-in-1 Box Set (`Book 244`)**, **n8n AI Agent Automation Handbook (`Book 242`)**, **Claude Code & MCP Engineering Cookbook (`Book 241`)**, **AI GPU Kubernetes, Cloudflare Edge & Lakehouse Security (`Book 238`)**, **Envoy, Kong API Gateway, WAF & Zero-Trust Ingress Engineering (`Book 234`)**, **OpenTelemetry Observability PII & MCP Gateway Security (`Book 233`)**, **SPIFFE/SPIRE, GraphQL Federation & FluxCD GitOps Security (`Book 230`)**, **Stripe PCI Webhooks, Supabase RLS & Firebase Security (`Book 226`)**, **AI Agent MCP Security, Tool Sandboxing & Prompt Firewalls (`Book 225`)**, and the **1000-SKU 24-Chapter Dark-Gold Master Codex (`Book 222`)**.
+Official **MIT-licensed companion code repository** covering **all 85 English Amazon KDP technical engineering books** (`Book 27` through `Book 264` — spanning our **266-Title KDP Catalog**) by **Laabe Studio** (QuanTong Master Inc), featuring **2027 OpenTelemetry, Structured Logging & PII-Safe Observability (`Book 264`)**, **2027 LLM Evaluation, Regression Testing & Hallucination Guardrails (`Book 263`)**, **2027 Stripe Subscription Billing, Dunning & Churn Engineering (`Book 260`)**, **2027 SQLite WAL, Litestream & Single-Node Production Mastery (`Book 259`)**, **Next.js, Supabase & PostgreSQL RLS Multi-Tenant Architecture 2027 (`Book 257`)**, **GitHub Actions CI/CD & Supply-Chain Security Handbook 2027 (`Book 256`)**, **PostgreSQL & pgvector Production RAG Engineering 2027 (`Book 253`)**, **Cloudflare Workers, D1 & R2 Production Engineering 2027 (`Book 252`)**, **Multi-PSP Revenue Engineering 2027 (`Book 249`)**, **Self-Hosted Docker, VPS & n8n Production Security Handbook 2027 (`Book 248`)**, **Production Micro-SaaS AI Architecture 2027 (`Book 246`)**, **The 2027 AI Agent Engineer's Complete Omnibus 3-in-1 Box Set (`Book 244`)**, **n8n AI Agent Automation Handbook (`Book 242`)**, **Claude Code & MCP Engineering Cookbook (`Book 241`)**, **AI GPU Kubernetes, Cloudflare Edge & Lakehouse Security (`Book 238`)**, **Envoy, Kong API Gateway, WAF & Zero-Trust Ingress Engineering (`Book 234`)**, **OpenTelemetry Observability PII & MCP Gateway Security (`Book 233`)**, **SPIFFE/SPIRE, GraphQL Federation & FluxCD GitOps Security (`Book 230`)**, **Stripe PCI Webhooks, Supabase RLS & Firebase Security (`Book 226`)**, **AI Agent MCP Security, Tool Sandboxing & Prompt Firewalls (`Book 225`)**, and the **1000-SKU 24-Chapter Dark-Gold Master Codex (`Book 222`)**.
 
-Every single lab ships with **100% zero-dependency Python 3.11+ security auditors, reliability engines, unified OASIS SARIF 2.1.0 CI/CD gates, and complete offline `unittest` suites** (**12,188 passing tests across 83 books**, **0 third-party dependencies**, **0 network calls**, **0 `.pyc` artifacts**).
+Every single lab ships with **100% zero-dependency Python 3.11+ security auditors, reliability engines, unified OASIS SARIF 2.1.0 CI/CD gates, and complete offline `unittest` suites** (**12,668 passing tests across 85 books**, **0 third-party dependencies**, **0 network calls**, **0 `.pyc` artifacts**).
 
 > **Note on Scope:** In the tradition of O'Reilly and Manning companion repositories, this public repo includes **only the open-source companion Python code labs, runnable demos, and unit tests** extracted from each book's `code_samples/`. Complete architectural blueprints, threat models, production remediation playbooks, and enterprise case studies are published in the **Amazon KDP full editions**, our **Whop Commercial Store**, and the **Laabe Studio Enterprise Sovereign Vault (`LS-130 $999`)**.
 
@@ -20,6 +20,8 @@ Need full production rulesets, automated remediation modules, executive complian
 | Edition | Scope & Commercial License | Direct Checkout |
 |---|---|---|
 | **Whop Flagship Store** | **80+ Instant-Download Pro Editions** — Complete DevSecOps, FinOps, Cloud & AI Toolkits | [**Browse All 80+ Pro SKUs →**](https://whop.com/laabe-studio/) |
+| **`LS-165` (`$24` Pro Kit)** | **OpenTelemetry, Structured Logging & PII-Safe Observability Starter Kit** — Companion Pack for `Book 264` | [**Get `LS-165` (`$24`) →**](https://laabe-studio.pages.dev/) |
+| **`LS-163` (`$19` Pro Kit)** | **LLM Evaluation, Regression Testing & Hallucination Guardrails Starter Kit** — Companion Pack for `Book 263` | [**Get `LS-163` (`$19`) →**](https://laabe-studio.pages.dev/) |
 | **`LS-162` (`$24` Pro Kit)** | **SQLite WAL, Litestream & Single-Node Production Starter Kit** — Companion Pack for `Book 259` | [**Get `LS-162` (`$24`) →**](https://laabe-studio.pages.dev/) |
 | **`LS-161` (`$19` Pro Kit)** | **Stripe Subscription Billing, Dunning & Revenue Recovery Engineering Kit** — Companion Pack for `Book 260` | [**Get `LS-161` (`$19`) →**](https://laabe-studio.pages.dev/) |
 | **`LS-158` (`$29` Pro Kit)** | **Next.js, Supabase & PostgreSQL RLS Multi-Tenant SaaS Production Kit** — Companion Pack for `Book 257` | [**Get `LS-158` (`$29`) →**](https://laabe-studio.pages.dev/) |
@@ -61,10 +63,12 @@ Need full production rulesets, automated remediation modules, executive complian
 
 ---
 
-## Companion Code Labs Index (83 Technical Books · 12,188 Verified Tests)
+## Companion Code Labs Index (85 Technical Books · 12,668 Verified Tests)
 
 | Book | Technical Book Title | Lab Directory | Unit Tests | Core Engineering & Security Topics |
 |---|---|---|---|---|
+| **Book 264** | **2027 OpenTelemetry, Structured Logging & PII-Safe Observability** | [`labs/book264-opentelemetry-logging-pii-observability`](./labs/book264-opentelemetry-logging-pii-observability) | **240 PASS** | 18-rule OpenTelemetry Collector, OTLP TLS, structured logging & PII safety auditor (`OTEL001`–`OTEL018`) + OASIS SARIF 2.1.0 (`otel_pii_observability_auditor.py`), W3C `traceparent` propagator, single-line UTC trace-correlated JSON logger, span tree bottleneck/orphan analyzer, LRU `MetricCardinalityGovernor` & multi-window SLO burn-rate alerts (`trace_context_log_correlator.py`), Mod-10 Luhn PAN/SSN/JWT/header scrubber, keyed HMAC-SHA256 pseudonymizer, deterministic `TailBasedSampler` & FinOps calculator (`pii_scrubber_and_sampler_engine.py`, `LS-165 $24`) |
+| **Book 263** | **2027 LLM Evaluation, Regression Testing & Hallucination Guardrails** | [`labs/book263-llm-eval-regression-hallucination-guardrails`](./labs/book263-llm-eval-regression-hallucination-guardrails) | **240 PASS** | 18-rule static LLM prompt, RAG & CI eval config auditor (`LLM001`–`LLM018`) + OASIS SARIF 2.1.0 (`llm_eval_guardrails_auditor.py`), deterministic CI regression harness supporting exact/contains/regex/JSON-schema/rubric/citation graders, P95 latency & token SLA gates, Wilson 95% confidence bounds & slice-level baseline vs. candidate diffing (`regression_eval_harness.py`), prompt-injection & system-canary shield, atomic claim-to-span lexical & numeric grounding verifier, calibrated refusal policy & per-tenant token FinOps circuit breaker (`hallucination_guardrail_engine.py`, `LS-163 $19`) |
 | **Book 260** | **2027 Stripe Subscription Billing, Dunning & Churn Engineering** | [`labs/book260-stripe-billing-dunning-churn`](./labs/book260-stripe-billing-dunning-churn) | **235 PASS** | 18-rule Stripe webhook, proration & dunning auditor (`STR001`–`STR018`) + OASIS SARIF 2.1.0 (`stripe_billing_security_auditor.py`), constant-time raw-body HMAC-SHA256 rolling-secret verifier (`<=300s` replay guard), idempotent out-of-order subscription state machine & integer-cents exact-second proration (`webhook_idempotency_proration_engine.py`), decline-code payday smart retry router, cancel-flow deflection, MRR/GRR/NRR cohort ledger & zero-drift ASC 606 schedule (`smart_dunning_churn_engine.py`, `LS-161 $19`) |
 | **Book 259** | **2027 SQLite WAL, Litestream & Single-Node Production Mastery** | [`labs/book259-sqlite-wal-litestream-production`](./labs/book259-sqlite-wal-litestream-production) | **235 PASS** | 18-rule SQLite PRAGMA, `STRICT` DDL, concurrency & Litestream YAML auditor (`SQL001`–`SQL018`) + OASIS SARIF 2.1.0 (`sqlite_wal_production_auditor.py`), live `sqlite3` `SingleWriterPool` (`BEGIN IMMEDIATE` + `query_only=ON` readers), `EXPLAIN QUERY PLAN` covering-index verifier & `CheckpointGovernor` circuit breaker (`wal_concurrency_engine.py`), SHA-256 hash-chained Litestream WAL streaming, tamper detection, exact-UTC PITR restore & single-node FinOps modeler (`litestream_pitr_simulator.py`, `LS-162 $24`) |
 | **Book 257** | **Next.js, Supabase & PostgreSQL RLS Multi-Tenant Architecture 2027** | [`labs/book257-nextjs-supabase-postgres-rls-multitenant`](./labs/book257-nextjs-supabase-postgres-rls-multitenant) | **240 PASS** | 18-rule SQL + Next.js App Router auditor (`NSR001`–`NSR018`) + OASIS SARIF 2.1.0 (`supabase_nextjs_rls_auditor.py`), PostgreSQL `FORCE + RESTRICTIVE` vs `PERMISSIVE` RLS policy proof simulator + PgBouncer `set_config(..., true)` leak verifier (`multitenant_rls_policy_simulator.py`), tenant-scoped RSC cache guard, constant-time Stripe HMAC webhook verifier, per-tenant sliding-window rate/idempotency limiter & Supabase/Vercel FinOps breaker (`nextjs_cache_billing_governor.py`, `LS-158 $29`) |
@@ -186,9 +190,21 @@ cd laabe-studio-devsecops-book-labs
 (cd labs/book222-sovereign-enterprise-devsecops-master-codex && PYTHONDONTWRITEBYTECODE=1 python3 -B unified_sovereign_sarif_hub.py --demo-hardened --format summary)
 ```
 
-### Run All 81 Book Lab Suites (11,718 Tests) in One Command
+### Run All 85 Book Lab Suites (12,668 Tests) in One Command
 
 ```bash
+# Run Book 264 (2027 OpenTelemetry, Structured Logging & PII-Safe Observability — 240 tests):
+(cd labs/book264-opentelemetry-logging-pii-observability && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p "test_*.py" -v)
+
+# Run Book 263 (2027 LLM Evaluation, Regression Testing & Hallucination Guardrails — 240 tests):
+(cd labs/book263-llm-eval-regression-hallucination-guardrails && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p "test_*.py" -v)
+
+# Run Book 260 (2027 Stripe Subscription Billing, Dunning & Churn Engineering — 235 tests):
+(cd labs/book260-stripe-billing-dunning-churn && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p "test_*.py" -v)
+
+# Run Book 259 (2027 SQLite WAL, Litestream & Single-Node Production Mastery — 235 tests):
+(cd labs/book259-sqlite-wal-litestream-production && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p "test_*.py" -v)
+
 # Run Book 257 (Next.js, Supabase & PostgreSQL RLS Multi-Tenant Architecture 2027 — 240 tests):
 (cd labs/book257-nextjs-supabase-postgres-rls-multitenant && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p "test_*.py" -v)
 
@@ -219,7 +235,7 @@ cd laabe-studio-devsecops-book-labs
 # Run Book 241 (Claude Code & MCP Engineering Cookbook — 201 tests):
 (cd labs/book241-claude-code-mcp-engineering-cookbook && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p "test_*.py" -v)
 
-# Run all 81 technical book lab suites:
+# Run all 85 technical book lab suites:
 for lab in labs/*; do
   echo "=== Running $lab ==="
   (cd "$lab" && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p "test_*.py")

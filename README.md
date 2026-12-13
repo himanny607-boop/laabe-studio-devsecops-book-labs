@@ -1,13 +1,13 @@
-# Laabe Studio — Complete Amazon KDP Technical Book Code Labs (`v2.8.0`)
+# Laabe Studio — Complete Amazon KDP Technical Book Code Labs (`v2.9.0`)
 
-[![Books](https://img.shields.io/badge/Technical%20Books-79%20KDP%20Monographs-0A66C2?style=for-the-badge)](https://laabe-studio.pages.dev/)
-[![Unit Tests](https://img.shields.io/badge/Verified%20Unit%20Tests-11%2C248%20PASS-2EA44F?style=for-the-badge)](#companion-code-labs-index-79-technical-books--11248-verified-tests)
+[![Books](https://img.shields.io/badge/Technical%20Books-81%20KDP%20Monographs-0A66C2?style=for-the-badge)](https://laabe-studio.pages.dev/)
+[![Unit Tests](https://img.shields.io/badge/Verified%20Unit%20Tests-11%2C718%20PASS-2EA44F?style=for-the-badge)](#companion-code-labs-index-81-technical-books--11718-verified-tests)
 [![Dependencies](https://img.shields.io/badge/Third--Party%20Deps-0%20Pure%20Stdlib-6E40C9?style=for-the-badge)](#quick-start-one-line-lab-execution)
 [![License](https://img.shields.io/badge/License-MIT-F38020?style=for-the-badge)](./LICENSE)
 
-Official **MIT-licensed companion code repository** covering **all 79 English Amazon KDP technical engineering books** (`Book 27` through `Book 253` — spanning our **254-Title KDP Catalog**) by **Laabe Studio** (QuanTong Master Inc), featuring **PostgreSQL & pgvector Production RAG Engineering 2027 (`Book 253`)**, **Cloudflare Workers, D1 & R2 Production Engineering 2027 (`Book 252`)**, **Multi-PSP Revenue Engineering 2027 (`Book 249`)**, **Self-Hosted Docker, VPS & n8n Production Security Handbook 2027 (`Book 248`)**, **Production Micro-SaaS AI Architecture 2027 (`Book 246`)**, **The 2027 AI Agent Engineer's Complete Omnibus 3-in-1 Box Set (`Book 244`)**, **n8n AI Agent Automation Handbook (`Book 242`)**, **Claude Code & MCP Engineering Cookbook (`Book 241`)**, **AI GPU Kubernetes, Cloudflare Edge & Lakehouse Security (`Book 238`)**, **Envoy, Kong API Gateway, WAF & Zero-Trust Ingress Engineering (`Book 234`)**, **OpenTelemetry Observability PII & MCP Gateway Security (`Book 233`)**, **SPIFFE/SPIRE, GraphQL Federation & FluxCD GitOps Security (`Book 230`)**, **Stripe PCI Webhooks, Supabase RLS & Firebase Security (`Book 226`)**, **AI Agent MCP Security, Tool Sandboxing & Prompt Firewalls (`Book 225`)**, and the **1000-SKU 24-Chapter Dark-Gold Master Codex (`Book 222`)**.
+Official **MIT-licensed companion code repository** covering **all 81 English Amazon KDP technical engineering books** (`Book 27` through `Book 257` — spanning our **258-Title KDP Catalog**) by **Laabe Studio** (QuanTong Master Inc), featuring **Next.js, Supabase & PostgreSQL RLS Multi-Tenant Architecture 2027 (`Book 257`)**, **GitHub Actions CI/CD & Supply-Chain Security Handbook 2027 (`Book 256`)**, **PostgreSQL & pgvector Production RAG Engineering 2027 (`Book 253`)**, **Cloudflare Workers, D1 & R2 Production Engineering 2027 (`Book 252`)**, **Multi-PSP Revenue Engineering 2027 (`Book 249`)**, **Self-Hosted Docker, VPS & n8n Production Security Handbook 2027 (`Book 248`)**, **Production Micro-SaaS AI Architecture 2027 (`Book 246`)**, **The 2027 AI Agent Engineer's Complete Omnibus 3-in-1 Box Set (`Book 244`)**, **n8n AI Agent Automation Handbook (`Book 242`)**, **Claude Code & MCP Engineering Cookbook (`Book 241`)**, **AI GPU Kubernetes, Cloudflare Edge & Lakehouse Security (`Book 238`)**, **Envoy, Kong API Gateway, WAF & Zero-Trust Ingress Engineering (`Book 234`)**, **OpenTelemetry Observability PII & MCP Gateway Security (`Book 233`)**, **SPIFFE/SPIRE, GraphQL Federation & FluxCD GitOps Security (`Book 230`)**, **Stripe PCI Webhooks, Supabase RLS & Firebase Security (`Book 226`)**, **AI Agent MCP Security, Tool Sandboxing & Prompt Firewalls (`Book 225`)**, and the **1000-SKU 24-Chapter Dark-Gold Master Codex (`Book 222`)**.
 
-Every single lab ships with **100% zero-dependency Python 3.11+ security auditors, reliability engines, unified OASIS SARIF 2.1.0 CI/CD gates, and complete offline `unittest` suites** (**11,248 passing tests across 79 books**, **0 third-party dependencies**, **0 network calls**, **0 `.pyc` artifacts**).
+Every single lab ships with **100% zero-dependency Python 3.11+ security auditors, reliability engines, unified OASIS SARIF 2.1.0 CI/CD gates, and complete offline `unittest` suites** (**11,718 passing tests across 81 books**, **0 third-party dependencies**, **0 network calls**, **0 `.pyc` artifacts**).
 
 > **Note on Scope:** In the tradition of O'Reilly and Manning companion repositories, this public repo includes **only the open-source companion Python code labs, runnable demos, and unit tests** extracted from each book's `code_samples/`. Complete architectural blueprints, threat models, production remediation playbooks, and enterprise case studies are published in the **Amazon KDP full editions**, our **Whop Commercial Store**, and the **Laabe Studio Enterprise Sovereign Vault (`LS-130 $999`)**.
 
@@ -20,6 +20,8 @@ Need full production rulesets, automated remediation modules, executive complian
 | Edition | Scope & Commercial License | Direct Checkout |
 |---|---|---|
 | **Whop Flagship Store** | **80+ Instant-Download Pro Editions** — Complete DevSecOps, FinOps, Cloud & AI Toolkits | [**Browse All 80+ Pro SKUs →**](https://whop.com/laabe-studio/) |
+| **`LS-158` (`$29` Pro Kit)** | **Next.js, Supabase & PostgreSQL RLS Multi-Tenant SaaS Production Kit** — Companion Pack for `Book 257` | [**Get `LS-158` (`$29`) →**](https://laabe-studio.pages.dev/) |
+| **`LS-157` (`$19` Pro Kit)** | **GitHub Actions CI/CD & Supply-Chain Security Production Hardening Kit** — Companion Pack for `Book 256` | [**Get `LS-157` (`$19`) →**](https://laabe-studio.pages.dev/) |
 | **`LS-155` (`$29` Pro Kit)** | **Cloudflare Workers, D1 & R2 Edge-First Zero-Ops SaaS Production Kit** — Companion Pack for `Book 252` | [**Get `LS-155` (`$29`) →**](https://laabe-studio.pages.dev/) |
 | **`LS-156` (`$24` Pro Kit)** | **PostgreSQL & pgvector Production RAG Engineering Kit** — Companion Pack for `Book 253` | [**Get `LS-156` (`$24`) →**](https://laabe-studio.pages.dev/) |
 | **`LS-152` (`$29` Pro Kit)** | **Self-Hosted Docker, VPS & n8n Production Hardening Pro Kit** — Companion Pack for `Book 248` | [**Get `LS-152` (`$29`) →**](https://laabe-studio.pages.dev/) |
@@ -57,10 +59,12 @@ Need full production rulesets, automated remediation modules, executive complian
 
 ---
 
-## Companion Code Labs Index (79 Technical Books · 11,248 Verified Tests)
+## Companion Code Labs Index (81 Technical Books · 11,718 Verified Tests)
 
 | Book | Technical Book Title | Lab Directory | Unit Tests | Core Engineering & Security Topics |
 |---|---|---|---|---|
+| **Book 257** | **Next.js, Supabase & PostgreSQL RLS Multi-Tenant Architecture 2027** | [`labs/book257-nextjs-supabase-postgres-rls-multitenant`](./labs/book257-nextjs-supabase-postgres-rls-multitenant) | **240 PASS** | 18-rule SQL + Next.js App Router auditor (`NSR001`–`NSR018`) + OASIS SARIF 2.1.0 (`supabase_nextjs_rls_auditor.py`), PostgreSQL `FORCE + RESTRICTIVE` vs `PERMISSIVE` RLS policy proof simulator + PgBouncer `set_config(..., true)` leak verifier (`multitenant_rls_policy_simulator.py`), tenant-scoped RSC cache guard, constant-time Stripe HMAC webhook verifier, per-tenant sliding-window rate/idempotency limiter & Supabase/Vercel FinOps breaker (`nextjs_cache_billing_governor.py`, `LS-158 $29`) |
+| **Book 256** | **GitHub Actions CI/CD & Supply-Chain Security Handbook 2027** | [`labs/book256-github-actions-cicd-supplychain-security`](./labs/book256-github-actions-cicd-supplychain-security) | **230 PASS** | 18-rule GitHub Actions workflow security auditor (`GHA001`–`GHA018`, 40-char SHA pinning, `pull_request_target` pwn requests, expression injection, least-privilege `permissions`, OIDC scoping) + OASIS SARIF 2.1.0 (`gha_workflow_security_auditor.py`), SLSA v1.0 DSSE provenance signer/verifier, CycloneDX 1.5/SPDX 2.3 SBOM & lockfile pin-drift policy gate (`slsa_provenance_sbom_verifier.py`), AWS/GCP/Azure OIDC trust-policy wildcard auditor, runner egress firewall, base64/hex secret-leak detector & CI FinOps circuit breaker (`oidc_runner_governance_engine.py`, `LS-157 $19`) |
 | **Book 253** | **PostgreSQL & pgvector Production RAG Engineering 2027** | [`labs/book253-postgresql-pgvector-production-rag-engineering`](./labs/book253-postgresql-pgvector-production-rag-engineering) | **235 PASS** | Exact FP32/`halfvec`/1-bit HNSW RAM modeler, recall/latency DDL tuner & 16-rule SARIF 2.1.0 auditor (`pgvector_hnsw_tuner_auditor.py`, `PGV001`–`PGV016`), hybrid BM25 + dense + 1-bit two-stage rescore RRF engine with Recall/MRR/NDCG evaluator (`hybrid_rrf_rag_engine.py`), `FORCE RLS` + PgBouncer-safe `set_config(..., true)`, tenant-isolated semantic cache & 2027 TCO budget breaker (`multitenant_rls_cost_controller.py`, `LS-156 $24`) |
 | **Book 252** | **Cloudflare Workers, D1 & R2 Production Engineering 2027** | [`labs/book252-cloudflare-workers-d1-r2-production-engineering`](./labs/book252-cloudflare-workers-d1-r2-production-engineering) | **230 PASS** | 18-rule `wrangler.toml`/Workers/D1/R2/Queues/CORS/Headers auditor + OASIS SARIF 2.1.0 (`wrangler_edge_config_auditor.py`, `CFW001`–`CFW018`), consistent-hash jurisdiction-pinned D1 shard router, SQLite SQL safety linter, causal RYOW bookmark manager, idempotent write coalescer & expand-contract DDL validator (`d1_sharding_consistency_engine.py`), pure-Python AWS SigV4 R2 presigned URL signer/verifier (`<=900s`, `$0` egress), RFC 9111 SWR cache planner & FinOps circuit breaker (`r2_presigned_cost_governor.py`, `LS-155 $29`) |
 | **Book 249** | **Multi-PSP Revenue Engineering 2027 (Stripe, Paddle & Polar.sh)** | [`labs/book249-multipsps-revenue-engineering`](./labs/book249-multipsps-revenue-engineering) | **218 PASS** | Unified Stripe multi-`v1`, Paddle `ts:body h1` & Polar.sh Standard Webhooks (`whsec_` base64) HMAC verifier (`multipsps_webhook_verifier.py`), `(psp, event_id)` + SHA-256 conflict DLQ & monotonic out-of-order entitlement state machine (`idempotent_entitlement_state_machine.py`), SHA-256 hash-chained Double-Entry `Decimal` GL, MoR tax routing, cent-exact ASC 606 schedules, 3-way payout reconciliation & SARIF 2.1.0 (`audit_grade_revenue_ledger.py`, `LS-153 $24`) |
@@ -178,9 +182,15 @@ cd laabe-studio-devsecops-book-labs
 (cd labs/book222-sovereign-enterprise-devsecops-master-codex && PYTHONDONTWRITEBYTECODE=1 python3 -B unified_sovereign_sarif_hub.py --demo-hardened --format summary)
 ```
 
-### Run All 79 Book Lab Suites (11,248 Tests) in One Command
+### Run All 81 Book Lab Suites (11,718 Tests) in One Command
 
 ```bash
+# Run Book 257 (Next.js, Supabase & PostgreSQL RLS Multi-Tenant Architecture 2027 — 240 tests):
+(cd labs/book257-nextjs-supabase-postgres-rls-multitenant && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p "test_*.py" -v)
+
+# Run Book 256 (GitHub Actions CI/CD & Supply-Chain Security Handbook 2027 — 230 tests):
+(cd labs/book256-github-actions-cicd-supplychain-security && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p "test_*.py" -v)
+
 # Run Book 253 (PostgreSQL & pgvector Production RAG Engineering 2027 — 235 tests):
 (cd labs/book253-postgresql-pgvector-production-rag-engineering && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p "test_*.py" -v)
 
@@ -205,7 +215,7 @@ cd laabe-studio-devsecops-book-labs
 # Run Book 241 (Claude Code & MCP Engineering Cookbook — 201 tests):
 (cd labs/book241-claude-code-mcp-engineering-cookbook && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p "test_*.py" -v)
 
-# Run all 79 technical book lab suites:
+# Run all 81 technical book lab suites:
 for lab in labs/*; do
   echo "=== Running $lab ==="
   (cd "$lab" && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p "test_*.py")

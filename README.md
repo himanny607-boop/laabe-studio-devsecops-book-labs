@@ -1,13 +1,13 @@
-# Laabe Studio — Complete Amazon KDP Technical Book Code Labs (`v2.5.0`)
+# Laabe Studio — Complete Amazon KDP Technical Book Code Labs (`v2.6.0`)
 
-[![Books](https://img.shields.io/badge/Technical%20Books-73%20KDP%20Monographs-0A66C2?style=for-the-badge)](https://laabe-studio.pages.dev/)
-[![Unit Tests](https://img.shields.io/badge/Verified%20Unit%20Tests-9%2C882%20PASS-2EA44F?style=for-the-badge)](#companion-code-labs-index-73-technical-books--9882-verified-tests)
+[![Books](https://img.shields.io/badge/Technical%20Books-75%20KDP%20Monographs-0A66C2?style=for-the-badge)](https://laabe-studio.pages.dev/)
+[![Unit Tests](https://img.shields.io/badge/Verified%20Unit%20Tests-10%2C349%20PASS-2EA44F?style=for-the-badge)](#companion-code-labs-index-75-technical-books--10349-verified-tests)
 [![Dependencies](https://img.shields.io/badge/Third--Party%20Deps-0%20Pure%20Stdlib-6E40C9?style=for-the-badge)](#quick-start-one-line-lab-execution)
 [![License](https://img.shields.io/badge/License-MIT-F38020?style=for-the-badge)](./LICENSE)
 
-Official **MIT-licensed companion code repository** covering **all 73 English Amazon KDP technical engineering books** (`Book 27` through `Book 242`) by **Laabe Studio** (QuanTong Master Inc), featuring **n8n AI Agent Automation Handbook (`Book 242`)**, **Claude Code & MCP Engineering Cookbook (`Book 241`)**, **AI GPU Kubernetes, Cloudflare Edge & Lakehouse Security (`Book 238`)**, **Envoy, Kong API Gateway, WAF & Zero-Trust Ingress Engineering (`Book 234`)**, **OpenTelemetry Observability PII & MCP Gateway Security (`Book 233`)**, **SPIFFE/SPIRE, GraphQL Federation & FluxCD GitOps Security (`Book 230`)**, **Stripe PCI Webhooks, Supabase RLS & Firebase Security (`Book 226`)**, **AI Agent MCP Security, Tool Sandboxing & Prompt Firewalls (`Book 225`)**, and the **1000-SKU 24-Chapter Dark-Gold Master Codex (`Book 222`)**.
+Official **MIT-licensed companion code repository** covering **all 75 English Amazon KDP technical engineering books** (`Book 27` through `Book 246`) by **Laabe Studio** (QuanTong Master Inc), featuring **Production Micro-SaaS AI Architecture 2027 (`Book 246`)**, **The 2027 AI Agent Engineer's Complete Omnibus 3-in-1 Box Set (`Book 244`)**, **n8n AI Agent Automation Handbook (`Book 242`)**, **Claude Code & MCP Engineering Cookbook (`Book 241`)**, **AI GPU Kubernetes, Cloudflare Edge & Lakehouse Security (`Book 238`)**, **Envoy, Kong API Gateway, WAF & Zero-Trust Ingress Engineering (`Book 234`)**, **OpenTelemetry Observability PII & MCP Gateway Security (`Book 233`)**, **SPIFFE/SPIRE, GraphQL Federation & FluxCD GitOps Security (`Book 230`)**, **Stripe PCI Webhooks, Supabase RLS & Firebase Security (`Book 226`)**, **AI Agent MCP Security, Tool Sandboxing & Prompt Firewalls (`Book 225`)**, and the **1000-SKU 24-Chapter Dark-Gold Master Codex (`Book 222`)**.
 
-Every single lab ships with **100% zero-dependency Python 3.11+ security auditors, reliability engines, unified OASIS SARIF 2.1.0 CI/CD gates, and complete offline `unittest` suites** (**9,882 passing tests across 73 books**, **0 third-party dependencies**, **0 network calls**, **0 `.pyc` artifacts**).
+Every single lab ships with **100% zero-dependency Python 3.11+ security auditors, reliability engines, unified OASIS SARIF 2.1.0 CI/CD gates, and complete offline `unittest` suites** (**10,349 passing tests across 75 books**, **0 third-party dependencies**, **0 network calls**, **0 `.pyc` artifacts**).
 
 > **Note on Scope:** In the tradition of O'Reilly and Manning companion repositories, this public repo includes **only the open-source companion Python code labs, runnable demos, and unit tests** extracted from each book's `code_samples/`. Complete architectural blueprints, threat models, production remediation playbooks, and enterprise case studies are published in the **Amazon KDP full editions**, our **Whop Commercial Store**, and the **Laabe Studio Enterprise Sovereign Vault (`LS-130 $999`)**.
 
@@ -22,7 +22,10 @@ Need full production rulesets, automated remediation modules, executive complian
 | **Whop Flagship Store** | **80+ Instant-Download Pro Editions** — Complete DevSecOps, FinOps, Cloud & AI Toolkits | [**Browse All 80+ Pro SKUs →**](https://whop.com/laabe-studio/) |
 | **`LS-145` (`$19` Tripwire)** | **Claude Code Enterprise Hook & `CLAUDE.md` Hardening Kit** — Companion Pack for `Book 241` & `tool_325` | [**Get `LS-145` (`$19`) →**](https://laabe-studio.pages.dev/) |
 | **`LS-147` (`$24` Tripwire)** | **25 Production n8n AI Agent & MCP Router JSON Workflow Vault** — Companion Pack for `Book 242` & `tool_330` | [**Get `LS-147` (`$24`) →**](https://laabe-studio.pages.dev/) |
-| **`LS-146` (`$29` Tripwire)** | **MCP Zero-Trust Gateway & Token Budget FinOps Pro Suite** — Companion Pack for `Book 241` & `tool_326` | [**Get `LS-146` (`$29`) →**](https://laabe-studio.pages.dev/) |
+| **`LS-146` (`$29` Tripwire)** | **MCP Zero-Trust Gateway & Token Budget FinOps Pro Suite** — Companion Pack for `Book 241` & `Book 246` | [**Get `LS-146` (`$29`) →**](https://laabe-studio.pages.dev/) |
+| **`LS-148` (`$99` Pro Kit)** | **2027 AI Agent Engineering Pro Kit** — MCP Security, Claude Code Hooks & Multi-LLM FinOps for `Book 244` | [**Get `LS-148` (`$99`) →**](https://laabe-studio.pages.dev/) |
+| **`LS-149` (`$119` Pro Kit)** | **Production Micro-SaaS AI Architecture Starter Kit** — Stripe Metering, Zero-Trust MCP & Edge Guardrails for `Book 246` | [**Get `LS-149` (`$119`) →**](https://laabe-studio.pages.dev/) |
+| **`LS-150` (`$129` Enterprise)** | **2027 Enterprise AI Agent Platform & Governance Complete Suite** — Multi-Team CI/CD & SARIF Telemetry for `Book 244` | [**Get `LS-150` (`$129`) →**](https://laabe-studio.pages.dev/) |
 | **`LS-140` (`$129`)** | **AI Agent Sandbox & MCP Gateway Enterprise Guard Pro** — Schema pinning, sandbox isolation & SARIF 2.1.0 | [**Instant Checkout (`$129`) →**](https://buy.stripe.com/3cIfZjfHp2BR2On6LBfQI2f) |
 | **`LS-137` (`$129`)** | **Zero-Trust SPIFFE/SPIRE & Workload Identity Guard Pro** — X.509/JWT-SVID & trust-domain enforcement | [**Instant Checkout (`$129`) →**](https://buy.stripe.com/8x28wR2UD4JZ60zfi7fQI2c) |
 | **`LS-139` (`$99`)** | **OpenTelemetry & Observability PII Vault Guard Pro** — Span/log PII redaction & OTLP collector hardening | [**Instant Checkout (`$99`) →**](https://buy.stripe.com/00w8wR0Mvdgv88H3zpfQI2e) |
@@ -50,10 +53,12 @@ Need full production rulesets, automated remediation modules, executive complian
 
 ---
 
-## Companion Code Labs Index (73 Technical Books · 9,882 Verified Tests)
+## Companion Code Labs Index (75 Technical Books · 10,349 Verified Tests)
 
 | Book | Technical Book Title | Lab Directory | Unit Tests | Core Engineering & Security Topics |
 |---|---|---|---|---|
+| **Book 246** | **Production Micro-SaaS AI Architecture 2027** | [`labs/book246-production-microsaas-ai-architecture-2027`](./labs/book246-production-microsaas-ai-architecture-2027) | **215 PASS** | Stripe Billing Meter idempotent ingestion, HMAC-SHA256 webhook replay defense & atomic prepaid credit ledger (`stripe_ai_usage_meter.py`), multi-tenant Zero-Trust MCP capability gateway & SARIF 2.1.0 (`zero_trust_mcp_tenant_gateway.py`), edge token-bucket rate limiter, concurrency bulkheads, USD circuit breakers & PII streaming redaction (`edge_tenant_guardrail_engine.py`, `LS-149 $119` & `LS-146 $29`) |
+| **Book 244 (3-in-1 Omnibus)** | **The 2027 AI Agent Engineer's Complete Omnibus (3-in-1 Box Set)** | [`labs/book244-ai-agent-engineers-complete-omnibus`](./labs/book244-ai-agent-engineers-complete-omnibus) | **252 PASS** | 3-Volume flagship engineering lab: MCP Zero-Trust Verifier (`ZT-MCP-001..026`, SHA-256 tool pinning, Unicode/BiDi poisoning defense, SSRF guard & SARIF 2.1.0), Claude Code Layered `CLAUDE.md` + fail-closed `PreToolUse`/`PostToolUse` policy engine + HMAC-chained tamper-evident ledger, Multi-LLM FinOps capability router, prefix-stable prompt caching & USD circuit breakers (`LS-148 $99` & `LS-150 $129`) |
 | **Book 242** | **n8n AI Agent Automation Handbook** | [`labs/book242-n8n-ai-agent-automation-handbook`](./labs/book242-n8n-ai-agent-automation-handbook) | **203 PASS** | Self-hosted n8n Queue-Mode validation: Kahn DAG cycle & orphan detector (`N8N-001..012`), constant-time HMAC-SHA256 webhook verifier with dual-key rotation & replay cache, jittered exponential backoff & DLQ classifier, RBAC + approval + failover MCP router (`LS-147 $24` & `tool_330`) |
 | **Book 241** | **Claude Code & MCP Engineering Cookbook** | [`labs/book241-claude-code-mcp-engineering-cookbook`](./labs/book241-claude-code-mcp-engineering-cookbook) | **201 PASS** | 40 production AI agent patterns: fail-closed `PreToolUse`/`PostToolUse` hooks & `CLAUDE.md` auditor (`CC-001..016`), MCP SHA-256 rug-pull pinning, description-poisoning & SSRF guard (`MCP-001..016`), 90% prompt-caching prefix normalizer, USD circuit breaker & OASIS SARIF 2.1.0 (`LS-145 $19`, `LS-146 $29`, `tool_325`/`tool_326`) |
 | **Book 238** | **AI GPU Kubernetes, Cloudflare Edge & Lakehouse Security** | [`labs/book238-ai-gpu-kubernetes-cloudflare-edge-lakehouse-security`](./labs/book238-ai-gpu-kubernetes-cloudflare-edge-lakehouse-security) | **400 PASS** | 60-rule SARIF 2.1.0 gate: Multi-tenant AI GPU Kubernetes MIG/DRA/NCCL/TEE & VRAM/DoW calculator (`GPU-001..018`, `LS-143 $129`), Cloudflare Workers/R2/D1/Tunnel/Edge WAF & burst evaluator (`CFE-001..018`, `LS-142 $99`), Apache Iceberg/Delta/Snowflake/BigQuery Lakehouse PII & GDPR retention (`LKH-001..018`, `LS-144 $89`) & 6 cross-plane kill chains (`GCL-KC01..06`) |
@@ -165,16 +170,22 @@ cd laabe-studio-devsecops-book-labs
 (cd labs/book222-sovereign-enterprise-devsecops-master-codex && PYTHONDONTWRITEBYTECODE=1 python3 -B unified_sovereign_sarif_hub.py --demo-hardened --format summary)
 ```
 
-### Run All 73 Book Lab Suites (9,882 Tests) in One Command
+### Run All 75 Book Lab Suites (10,349 Tests) in One Command
 
 ```bash
+# Run Book 246 (Production Micro-SaaS AI Architecture 2027 — 215 tests):
+(cd labs/book246-production-microsaas-ai-architecture-2027 && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p "test_*.py" -v)
+
+# Run Book 244 (The 2027 AI Agent Engineer's Complete Omnibus — 252 tests):
+(cd labs/book244-ai-agent-engineers-complete-omnibus && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p "test_*.py" -v)
+
 # Run Book 242 (n8n AI Agent Automation Handbook — 203 tests):
 (cd labs/book242-n8n-ai-agent-automation-handbook && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p "test_*.py" -v)
 
 # Run Book 241 (Claude Code & MCP Engineering Cookbook — 201 tests):
 (cd labs/book241-claude-code-mcp-engineering-cookbook && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p "test_*.py" -v)
 
-# Run all 73 technical book lab suites:
+# Run all 75 technical book lab suites:
 for lab in labs/*; do
   echo "=== Running $lab ==="
   (cd "$lab" && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p "test_*.py")

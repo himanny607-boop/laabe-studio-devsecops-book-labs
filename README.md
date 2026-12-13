@@ -13,6 +13,21 @@ Every single lab ships with **100% zero-dependency Python 3.11+ security auditor
 
 ---
 
+## Instant Pro Upgrade & Direct Checkout
+
+Need full production rulesets, automated remediation modules, executive compliance packs, or commercial multi-seat licensing? All **Pro Editions** are zero-dependency, offline-first, and available for instant download via **Stripe Direct Checkout** or **Whop**:
+
+| Edition | Scope & Commercial License | Direct Checkout |
+|---|---|---|
+| **Whop Flagship Store** | **80+ Instant-Download Pro Editions** — Complete DevSecOps, FinOps, Cloud & AI Toolkits | [**Browse All 80+ Pro SKUs →**](https://whop.com/laabe-studio/) |
+| **`LS-140` (`$129`)** | **AI Agent Sandbox & MCP Gateway Enterprise Guard Pro** — Schema pinning, sandbox isolation & SARIF 2.1.0 | [**Instant Checkout (`$129`) →**](https://buy.stripe.com/3cIfZjfHp2BR2On6LBfQI2f) |
+| **`LS-137` (`$129`)** | **Zero-Trust SPIFFE/SPIRE & Workload Identity Guard Pro** — X.509/JWT-SVID & trust-domain enforcement | [**Instant Checkout (`$129`) →**](https://buy.stripe.com/8x28wR2UD4JZ60zfi7fQI2c) |
+| **`LS-139` (`$99`)** | **OpenTelemetry & Observability PII Vault Guard Pro** — Span/log PII redaction & OTLP collector hardening | [**Instant Checkout (`$99`) →**](https://buy.stripe.com/00w8wR0Mvdgv88H3zpfQI2e) |
+| **`LS-130` (`$999`)** | **500-Seat Global Enterprise Security Suite** — Sovereign Master Vault, multi-org policies & 500-seat license | [**Enterprise Checkout (`$999`) →**](https://buy.stripe.com/4gM00l9j1gsH74D7PFfQI25) |
+| **Free Tools Hub** | **316 Zero-Backend Offline Browser Tools** — DevSecOps, FinOps, SBOM, MCP, OTel & SaaS calculators | [**Open 316 Free Tools →**](https://himanny607-boop.github.io/laabe-studio-site/tools/) |
+
+---
+
 ## Featured Milestone: Book 222 (1000-SKU Master Codex) & `LS-130 ($999)` Sovereign Vault
 
 - **Book 222 (`$14.99` Amazon KDP Edition)** — *The 1000-SKU Sovereign Enterprise DevSecOps, Edge & SLSA Master Codex* ([`labs/book222-sovereign-enterprise-devsecops-master-codex`](./labs/book222-sovereign-enterprise-devsecops-master-codex)): **48 deterministic rules**, **10 cross-domain kill-chain correlators**, **Seven-Framework Compliance Matrix** (`EU DORA`, `NIS2`, `SOC 2 Type II`, `ISO 27001:2022`, `HIPAA`, `PCI-DSS 4.0`, `EU AI Act`), native **SARIF 2.1.0**, and **272 passing unit tests**.
@@ -22,13 +37,13 @@ Every single lab ships with **100% zero-dependency Python 3.11+ security auditor
 
 ## Laabe Studio Ecosystem & Full Editions
 
-- **Full Amazon KDP Editions & Official Storefront (`LS-130 $999` Master Vault & 135 Pro CLI Toolkits)**: https://laabe-studio.pages.dev/
-- **300 Free Offline Browser DevTools & Security Evaluators (GitHub Pages)**: https://himanny607-boop.github.io/laabe-studio-site/
-- **Whop Flagship Commercial Store (Enterprise Toolkits & Bundles)**: https://whop.com/laabe-studio/
+- **Full Amazon KDP Editions & Official Storefront (`LS-130 $999` Master Vault & 141 Live Stripe Checkouts)**: https://laabe-studio.pages.dev/
+- **316 Free Offline Browser DevTools & Security Evaluators (GitHub Pages)**: https://himanny607-boop.github.io/laabe-studio-site/tools/
+- **Whop Flagship Commercial Store (80+ Pro Toolkits & Bundles)**: https://whop.com/laabe-studio/
 - **Laabe Studio Substack Deep-Dive Engineering Newsletter**: https://laabestudio.substack.com/
-- **53 Free MIT DevSecOps Mini CLI Scanners**: https://github.com/himanny607-boop/laabe-studio-devsecops-mini
-- **26 Single-File Substack SARIF CLI Auditors (160 Core Rules)**: https://github.com/himanny607-boop/laabe-studio-substack-cli-vault
-- **56 Free Cyber-Noir Detective HTML5 Arcade**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
+- **55 Free MIT DevSecOps Mini CLI Scanners (1,965 Verified Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-mini
+- **28 Single-File Substack SARIF CLI Auditors (172 Core Rules)**: https://github.com/himanny607-boop/laabe-studio-substack-cli-vault
+- **58 Free Cyber-Noir Detective HTML5 Arcade**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 
 ---
 

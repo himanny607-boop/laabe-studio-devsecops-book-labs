@@ -1,13 +1,13 @@
-# Laabe Studio — Complete Amazon KDP Technical Book Code Labs (`v2.3.0`)
+# Laabe Studio — Complete Amazon KDP Technical Book Code Labs (`v2.4.0`)
 
-[![Books](https://img.shields.io/badge/Technical%20Books-70%20KDP%20Monographs-0A66C2?style=for-the-badge)](https://laabe-studio.pages.dev/)
-[![Unit Tests](https://img.shields.io/badge/Verified%20Unit%20Tests-9%2C078%20PASS-2EA44F?style=for-the-badge)](#companion-code-labs-index-70-technical-books--9078-verified-tests)
+[![Books](https://img.shields.io/badge/Technical%20Books-71%20KDP%20Monographs-0A66C2?style=for-the-badge)](https://laabe-studio.pages.dev/)
+[![Unit Tests](https://img.shields.io/badge/Verified%20Unit%20Tests-9%2C478%20PASS-2EA44F?style=for-the-badge)](#companion-code-labs-index-71-technical-books--9478-verified-tests)
 [![Dependencies](https://img.shields.io/badge/Third--Party%20Deps-0%20Pure%20Stdlib-6E40C9?style=for-the-badge)](#quick-start-one-line-lab-execution)
 [![License](https://img.shields.io/badge/License-MIT-F38020?style=for-the-badge)](./LICENSE)
 
-Official **MIT-licensed companion code repository** covering **all 70 English Amazon KDP technical engineering books** (`Book 27` through `Book 234`) by **Laabe Studio** (QuanTong Master Inc), featuring **Envoy, Kong API Gateway, WAF & Zero-Trust Ingress Engineering (`Book 234`)**, **OpenTelemetry Observability PII & MCP Gateway Security (`Book 233`)**, **SPIFFE/SPIRE, GraphQL Federation & FluxCD GitOps Security (`Book 230`)**, **Stripe PCI Webhooks, Supabase RLS & Firebase Security (`Book 226`)**, **AI Agent MCP Security, Tool Sandboxing & Prompt Firewalls (`Book 225`)**, and the **1000-SKU 24-Chapter Dark-Gold Master Codex (`Book 222`)**.
+Official **MIT-licensed companion code repository** covering **all 71 English Amazon KDP technical engineering books** (`Book 27` through `Book 238`) by **Laabe Studio** (QuanTong Master Inc), featuring **AI GPU Kubernetes, Cloudflare Edge & Lakehouse Security (`Book 238`)**, **Envoy, Kong API Gateway, WAF & Zero-Trust Ingress Engineering (`Book 234`)**, **OpenTelemetry Observability PII & MCP Gateway Security (`Book 233`)**, **SPIFFE/SPIRE, GraphQL Federation & FluxCD GitOps Security (`Book 230`)**, **Stripe PCI Webhooks, Supabase RLS & Firebase Security (`Book 226`)**, **AI Agent MCP Security, Tool Sandboxing & Prompt Firewalls (`Book 225`)**, and the **1000-SKU 24-Chapter Dark-Gold Master Codex (`Book 222`)**.
 
-Every single lab ships with **100% zero-dependency Python 3.11+ security auditors, reliability engines, unified OASIS SARIF 2.1.0 CI/CD gates, and complete offline `unittest` suites** (**9,078 passing tests across 70 books**, **0 third-party dependencies**, **0 network calls**, **0 `.pyc` artifacts**).
+Every single lab ships with **100% zero-dependency Python 3.11+ security auditors, reliability engines, unified OASIS SARIF 2.1.0 CI/CD gates, and complete offline `unittest` suites** (**9,478 passing tests across 71 books**, **0 third-party dependencies**, **0 network calls**, **0 `.pyc` artifacts**).
 
 > **Note on Scope:** In the tradition of O'Reilly and Manning companion repositories, this public repo includes **only the open-source companion Python code labs, runnable demos, and unit tests** extracted from each book's `code_samples/`. Complete architectural blueprints, threat models, production remediation playbooks, and enterprise case studies are published in the **Amazon KDP full editions**, our **Whop Commercial Store**, and the **Laabe Studio Enterprise Sovereign Vault (`LS-130 $999`)**.
 
@@ -47,10 +47,11 @@ Need full production rulesets, automated remediation modules, executive complian
 
 ---
 
-## Companion Code Labs Index (70 Technical Books · 9,078 Verified Tests)
+## Companion Code Labs Index (71 Technical Books · 9,478 Verified Tests)
 
 | Book | Technical Book Title | Lab Directory | Unit Tests | Core Engineering & Security Topics |
 |---|---|---|---|---|
+| **Book 238** | **AI GPU Kubernetes, Cloudflare Edge & Lakehouse Security** | [`labs/book238-ai-gpu-kubernetes-cloudflare-edge-lakehouse-security`](./labs/book238-ai-gpu-kubernetes-cloudflare-edge-lakehouse-security) | **400 PASS** | 60-rule SARIF 2.1.0 gate: Multi-tenant AI GPU Kubernetes MIG/DRA/NCCL/TEE & VRAM/DoW calculator (`GPU-001..018`, `LS-143 $129`), Cloudflare Workers/R2/D1/Tunnel/Edge WAF & burst evaluator (`CFE-001..018`, `LS-142 $99`), Apache Iceberg/Delta/Snowflake/BigQuery Lakehouse PII & GDPR retention (`LKH-001..018`, `LS-144 $89`) & 6 cross-plane kill chains (`GCL-KC01..06`) |
 | **Book 234** | **Envoy, Kong API Gateway, WAF & Zero-Trust Ingress Engineering** | [`labs/book234-envoy-kong-api-gateway-waf-zerotrust-ingress-engineering`](./labs/book234-envoy-kong-api-gateway-waf-zerotrust-ingress-engineering) | **238 PASS** | 51-rule SARIF 2.1.0 gate: Envoy/Kong API Gateway TLS/mTLS & token-bucket burst calculator (`EKG-001..015`), Cloud WAF/OWASP CRS & JWT/JWKS hardening (`WAF-001..015`), K8s Ingress/Gateway API & HPA Economic-DoS cost modeler (`ING-001..015`) & 6 ingress kill chains (`IW-KC01..06`) |
 | **Book 233** | **OpenTelemetry Observability PII & MCP Gateway Security** | [`labs/book233-opentelemetry-observability-pii-mcp-gateway-security`](./labs/book233-opentelemetry-observability-pii-mcp-gateway-security) | **309 PASS** | 51-rule SARIF 2.1.0 gate: OTel Collector PII Vault, Luhn payload scanner & cardinality risk estimator (`OTEL-001..015`), MCP Gateway SHA-256 tool-schema pinning (`MCP-001..015`), AI agent sandbox isolation & IMDS/DLP egress guard (`SBX-001..015`) & 6 tri-plane kill chains (`OM-KC01..06`) |
 | **Book 230** | **SPIFFE/SPIRE, GraphQL Federation & FluxCD GitOps Security** | [`labs/book230-spiffe-spire-graphql-federation-fluxcd-gitops-security`](./labs/book230-spiffe-spire-graphql-federation-fluxcd-gitops-security) | **324 PASS** | 51-rule SARIF 2.1.0 gate: SPIFFE/SPIRE workload identity & X.509/JWT-SVID verification (`SPF-001..015`), GraphQL Federation v2 / Apollo Router & query complexity (`GQL-001..015`), FluxCD/Helm/Kustomize GitOps supply chain (`FLX-001..015`) & 6 tri-plane kill chains (`TRI-KC01..06`) |
@@ -134,6 +135,9 @@ Clone the repository and run any book's complete companion lab offline with **ze
 git clone https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs.git
 cd laabe-studio-devsecops-book-labs
 
+# Run Book 238 (AI GPU Kubernetes, Cloudflare Edge & Lakehouse Security — 400 tests):
+(cd labs/book238-ai-gpu-kubernetes-cloudflare-edge-lakehouse-security && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p "test_*.py" -v)
+
 # Run Book 234 (Envoy, Kong API Gateway, WAF & Zero-Trust Ingress Engineering — 238 tests):
 (cd labs/book234-envoy-kong-api-gateway-waf-zerotrust-ingress-engineering && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p "test_*.py" -v)
 
@@ -156,7 +160,7 @@ cd laabe-studio-devsecops-book-labs
 (cd labs/book222-sovereign-enterprise-devsecops-master-codex && PYTHONDONTWRITEBYTECODE=1 python3 -B unified_sovereign_sarif_hub.py --demo-hardened --format summary)
 ```
 
-### Run All 70 Book Lab Suites (9,078 Tests) in One Command
+### Run All 71 Book Lab Suites (9,478 Tests) in One Command
 
 ```bash
 for lab in labs/*; do

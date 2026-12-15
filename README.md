@@ -1,5 +1,13 @@
 # Laabe Studio — Complete Amazon KDP Technical Book Code Labs (`v2.60.0` — `183 Books` · 🏆 `62,264` Verified Tests · 🏆 `462`-Title KDP/Kobo Global Catalog)
 
+<!-- LAABE_GH_CONVERSION_BANNER_V1 -->
+> **🎁 Limited-Time Launch Event (30% OFF) & 772 Free Browser Tools by Laabe Studio**
+> - 🛠️ **772 Zero-Login Local Calculators** (1099/S-Corp Tax, AI FinOps, SaaS Pricing, Cashflow): **[Try Free Online →](https://himanny607-boop.github.io/laabe-studio-site/tools/?utm_source=github&utm_medium=readme_banner&utm_campaign=launch30)**
+> - 🛍️ **30% OFF Editable Excel / Google Sheets & Printable Business Kits** (Instant Download on Etsy): **[Shop 30% OFF →](https://www.etsy.com/shop/LaabeStudio?coupon=NEWYEAR2027&utm_source=github&utm_medium=readme_banner&utm_campaign=launch30)**
+> - 🚀 **1,770+ Pro Toolkits & Commercial Bundles** (20% OFF with code `NEWYEAR2027`): **[Browse Whop Store →](https://whop.com/laabe-studio/?utm_source=github&utm_medium=readme_banner&utm_campaign=launch30)**
+> - 📬 **Weekly Engineering & Solopreneur Briefings**: **[Subscribe on Substack →](https://laabestudio.substack.com/)**
+
+
 [![462-Title KDP Catalog](https://img.shields.io/badge/KDP%20Catalog-462%20Published%20Titles-B4861C?style=for-the-badge)](https://laabe-studio.pages.dev/)
 [![Milestone](https://img.shields.io/badge/Milestone-183%20Open--Source%20Book%20Labs-D97706?style=for-the-badge)](https://laabe-studio.pages.dev/)
 [![Books](https://img.shields.io/badge/Technical%20Books-183%20KDP%20Monographs-0A66C2?style=for-the-badge)](https://laabe-studio.pages.dev/)
